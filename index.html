@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="cs">
 
@@ -18,7 +19,6 @@
             padding: 0;
         }
 
-
         /* =========================================
            BODY
         ========================================= */
@@ -30,11 +30,9 @@
             line-height: 1.6;
         }
 
-        /* zamezí posouvání stránky pod otevřeným modalem */
         body.modal-open {
             overflow: hidden;
         }
-
 
         /* =========================================
            MAIN CONTAINER
@@ -44,7 +42,6 @@
             width: min(1200px, 90%);
             margin: 0 auto;
         }
-
 
         /* =========================================
            MAIN LAYOUT
@@ -66,7 +63,6 @@
             min-width: 0;
             padding: 40px 0 40px 40px;
         }
-
 
         /* =========================================
            TYPOGRAPHY
@@ -114,7 +110,6 @@
             margin-bottom: 8px;
         }
 
-
         /* =========================================
            LINKS
         ========================================= */
@@ -128,10 +123,6 @@
             color: #0b4f82;
             text-decoration: underline;
         }
-
-
-
-
 
         /* =========================================
            PORTFOLIO
@@ -163,7 +154,6 @@
             text-decoration: none;
         }
 
-
         /* =========================================
            PROJECT GRID
         ========================================= */
@@ -175,7 +165,6 @@
             margin-bottom: 45px;
         }
 
-
         /* =========================================
            PROJECT CARD
         ========================================= */
@@ -186,7 +175,6 @@
             border-radius: 8px;
             background: #fff;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-
             transition:
                 transform 0.2s ease,
                 box-shadow 0.2s ease;
@@ -203,7 +191,6 @@
             text-decoration: none;
         }
 
-        /* karta, která otevírá modal */
         .project-card > a.pdf-trigger {
             cursor: zoom-in;
         }
@@ -212,7 +199,6 @@
             outline: 3px solid #1769aa;
             outline-offset: -3px;
         }
-
 
         /* =========================================
            PROJECT IMAGE
@@ -226,15 +212,12 @@
         .project-preview img {
             display: block;
             width: 100%;
-
-            transition:
-                transform 0.3s ease;
+            transition: transform 0.3s ease;
         }
 
         .project-card:hover .project-preview img {
             transform: scale(1.03);
         }
-
 
         /* =========================================
            PROJECT CONTENT
@@ -259,7 +242,6 @@
             font-size: 0.9rem;
         }
 
-
         /* =========================================
            PROFILE / CONTACT
         ========================================= */
@@ -281,7 +263,6 @@
             font-weight: normal;
         }
 
-
         /* =========================================
            PROFESSIONAL PROFILE
         ========================================= */
@@ -294,7 +275,6 @@
             margin-bottom: 25px;
         }
 
-
         /* =========================================
            COLUMN SEPARATOR
         ========================================= */
@@ -302,7 +282,6 @@
         .border-left {
             border-left: 1px solid #ddd;
         }
-
 
         /* =========================================
            FOOTER
@@ -312,10 +291,8 @@
             display: flex;
             justify-content: center;
             align-items: center;
-
             width: 100%;
             padding: 25px 0;
-
             border-top: 1px solid #ddd;
             color: #777;
             font-size: 0.9rem;
@@ -325,7 +302,6 @@
             margin: 0;
         }
 
-
         /* =========================================
            MODAL (PDF PŘEKRYV)
         ========================================= */
@@ -334,12 +310,10 @@
             position: fixed;
             inset: 0;
             z-index: 1000;
-
             display: flex;
             align-items: center;
             justify-content: center;
             padding: 24px;
-
             background: rgba(0, 0, 0, 0.7);
             animation: modal-fade 0.2s ease;
         }
@@ -351,15 +325,12 @@
         .modal-dialog {
             display: flex;
             flex-direction: column;
-
             width: min(1000px, 100%);
             height: min(90vh, 100%);
-
             overflow: hidden;
             border-radius: 8px;
             background: #fff;
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
-
             animation: modal-rise 0.25s ease;
         }
 
@@ -368,7 +339,6 @@
             align-items: center;
             justify-content: space-between;
             gap: 16px;
-
             padding: 12px 16px;
             border-bottom: 1px solid #ddd;
             background: #fafafa;
@@ -394,7 +364,6 @@
         .modal-close {
             width: 36px;
             height: 36px;
-
             border: 1px solid #ccc;
             border-radius: 6px;
             background: #fff;
@@ -402,7 +371,6 @@
             font-size: 1.4rem;
             line-height: 1;
             cursor: pointer;
-
             transition:
                 background-color 0.2s ease,
                 border-color 0.2s ease;
@@ -429,12 +397,10 @@
         .modal-status {
             position: absolute;
             inset: 0;
-
             display: flex;
             align-items: center;
             justify-content: center;
             padding: 20px;
-
             color: #555;
             text-align: center;
         }
@@ -465,13 +431,11 @@
             }
         }
 
-
         /* =========================================
            RESPONSIVE
         ========================================= */
 
         @media (max-width: 900px) {
-
             .container {
                 width: 90%;
             }
@@ -497,13 +461,11 @@
             }
         }
 
-
         /* =========================================
            SMALL MOBILE
         ========================================= */
 
         @media (max-width: 600px) {
-
             .container {
                 width: 90%;
             }
@@ -534,14 +496,28 @@
                 height: 100%;
                 border-radius: 0;
             }
+
+            .modal-header {
+                gap: 8px;
+                padding: 10px;
+            }
+
+            .modal-actions {
+                gap: 8px;
+            }
+
+            .modal-title {
+                font-size: 0.9rem;
+            }
+
+            .modal-external {
+                font-size: 0.8rem;
+            }
         }
     </style>
 </head>
 
-
 <body>
-
-    
 
     <div class="container">
 
@@ -583,33 +559,35 @@
                     turektomas474@gmail.com
                 </p>
 
-                    <!-- KARTA S KATALOGEM – otevírá PDF v modalu.
-                         Bez JavaScriptu odkaz otevře PDF na GitHubu v nové záložce. -->
-                    <article class="project-card">
+                <!-- KARTA S GRAFICKÝM KATALOGEM -->
 
-                        <a
-                            href="https://github.com/turektomas474/graphic-design-catalog/blob/main/katalog_opraveny-chyby.pdf"
-                            class="pdf-trigger"
-                            data-modal-target="pdf-modal"
-                            target="_blank"
-                            rel="noopener"
-                            aria-haspopup="dialog"
-                            aria-label="Otevřít katalog grafických prací (PDF)">
+                <article class="project-card">
 
-                            <div class="project-preview">
-                                <img
-                                    src="img/katalog_str01.jpg"
-                                    alt="Katalog grafických prací">
-                            </div>
+                    <a
+                        href="https://github.com/turektomas474/graphic-design-catalog/blob/main/katalog_opraveny-chyby.pdf"
+                        class="pdf-trigger"
+                        data-modal-target="pdf-modal"
+                        data-pdf-embed="https://cdn.jsdelivr.net/gh/turektomas474/graphic-design-catalog@main/katalog_opraveny-chyby.pdf"
+                        data-pdf-title="Katalog grafických prací"
+                        target="_blank"
+                        rel="noopener"
+                        aria-haspopup="dialog"
+                        aria-label="Otevřít katalog grafických prací (PDF)">
 
-                        </a>
+                        <div class="project-preview">
+                            <img
+                                src="img/katalog_str01.jpg"
+                                alt="Katalog grafických prací">
+                        </div>
 
-                    </article>
+                    </a>
 
-                <!-- <h2>Portfolio</h2>
+                </article>
+
+                <!--
+                <h2>Portfolio</h2>
 
                 <ul class="portfolio-list">
-
                     <li>
                         <a
                             href="https://user42068.github.io/chrome-design-studio/landing2/index.html"
@@ -625,11 +603,10 @@
                             Landing page 3
                         </a>
                     </li>
-
-                </ul> -->
+                </ul>
+                -->
 
             </div>
-
 
             <!-- =====================================
                  RIGHT COLUMN
@@ -638,7 +615,6 @@
             <div class="col-66 border-left">
 
                 <h1>Projekty</h1>
-
 
                 <div class="projects-grid">
 
@@ -649,19 +625,14 @@
                         <a href="https://turektomas474.github.io/static-web/index.html">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/static-web.png"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    Zprovoznění statického webu
-                                </h3>
+                                <h3>Zprovoznění statického webu</h3>
 
                                 <p class="project-date">
                                     19. 9. 2026
@@ -682,7 +653,6 @@
 
                     </article>
 
-
                     <!-- PROJECT 2 -->
 
                     <article class="project-card">
@@ -690,19 +660,14 @@
                         <a href="https://turektomas474.github.io/landing-page-verbose/index.html">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/landing-page-verbose.png"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    Oprava verbose kódu
-                                </h3>
+                                <h3>Oprava verbose kódu</h3>
 
                                 <p class="project-date">
                                     19. 9. 2026
@@ -726,7 +691,6 @@
 
                     </article>
 
-
                     <!-- PROJECT 3 -->
 
                     <article class="project-card">
@@ -734,19 +698,14 @@
                         <a href="https://turektomas474.github.io/eshop-architecture/index.html">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/eshop-architecture.png"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    Analýza architektury e-shopu
-                                </h3>
+                                <h3>Analýza architektury e-shopu</h3>
 
                                 <p class="project-date">
                                     19. 9. 2026
@@ -772,7 +731,6 @@
 
                     </article>
 
-
                     <!-- PROJECT 4 -->
 
                     <article class="project-card">
@@ -780,19 +738,14 @@
                         <a href="https://turektomas474.github.io/javascript-components/index.html">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/javascript-components.png"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    JS komponenty
-                                </h3>
+                                <h3>JS komponenty</h3>
 
                                 <p class="project-date">
                                     19. 9. 2026
@@ -820,39 +773,25 @@
 
                 </div>
 
-
                 <!-- =====================================
                      PROFILE
                 ====================================== -->
 
                 <div class="profile">
 
-                    <!-- <h1>
-                        Tomáš Turek
-                    </h1>
+                    <!--
+                    <h1>Tomáš Turek</h1>
 
                     <div class="contact">
-
-                        <h3>
-                            Praha
-                        </h3>
-
-                        <h3>
-                            +420 608 744 371
-                        </h3>
-
-                        <h3>
-                            turektomas68@gmail.com
-                        </h3>
-
-                    </div> -->
-
+                        <h3>Praha</h3>
+                        <h3>+420 608 744 371</h3>
+                        <h3>turektomas68@gmail.com</h3>
+                    </div>
+                    -->
 
                     <div class="professional-profile">
 
-                        <h2>
-                            Praktická zkušenost s webovým vývojem
-                        </h2>
+                        <h2>Praktická zkušenost s webovým vývojem</h2>
 
                         <p>
                             Samostatně pracuji na analýze, opravách a postupném
@@ -916,7 +855,6 @@
 
                 </div>
 
-
                 <div class="projects-grid">
 
                     <!-- PROJECT 5 -->
@@ -926,26 +864,22 @@
                         <a href="https://turektomas474.github.io/prankster-dashboard/app.html">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/prankster-dashboard.jpg"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    Prankster Dashboard
-                                </h3>
+                                <h3>Prankster Dashboard</h3>
 
                                 <p class="project-date">
                                     1. 10. 2026
                                 </p>
 
                                 <p>
-                                    Dokončeno: Funkčnost odesílání textu z pravé sekce do levé po zaškrtnutí políčka.
+                                    Dokončeno: Funkčnost odesílání textu
+                                    z pravé sekce do levé po zaškrtnutí políčka.
                                 </p>
 
                                 <p>
@@ -958,24 +892,21 @@
 
                     </article>
 
+                    <!-- PROJECT 6 -->
+
                     <article class="project-card">
 
                         <a href="https://turektomas474.github.io/profi-terry-photo/">
 
                             <div class="project-preview">
-
                                 <img
                                     src="img/profi-terry-photo.jpg"
                                     alt="Náhled projektu">
-
                             </div>
-
 
                             <div class="project-content">
 
-                                <h3>
-                                    Branding for Tereza
-                                </h3>
+                                <h3>Branding for Tereza</h3>
 
                                 <p class="project-date">
                                     12. 10. 2026
@@ -986,7 +917,8 @@
                                 </p>
 
                                 <p>
-                                    Další úkol: AI DRIVEN zprovoznení backendu skutečného produkčního e-shopu.
+                                    Další úkol: AI DRIVEN zprovoznění backendu
+                                    skutečného produkčního e-shopu.
                                 </p>
 
                             </div>
@@ -995,14 +927,36 @@
 
                     </article>
 
+                    <!-- PROJECT 7: KATIA & McGREGOR -->
+
+                    <article class="project-card">
+
+                        <a
+                            href="https://github.com/turektomas474/katia-mcGregor/blob/main/katia-a-mcGregor-predposledni-verze.pdf"
+                            class="pdf-trigger"
+                            data-modal-target="pdf-modal"
+                            data-pdf-embed="https://cdn.jsdelivr.net/gh/turektomas474/katia-mcGregor@main/katia-a-mcGregor-predposledni-verze.pdf"
+                            data-pdf-title="Katia & McGregor"
+                            target="_blank"
+                            rel="noopener"
+                            aria-haspopup="dialog"
+                            aria-label="Otevřít komiksovou knížku Katia a McGregor (PDF)">
+
+                            <div class="project-preview">
+                                <img
+                                    src="img/katia-a-mcGregor.jpg"
+                                    alt="Katia & McGregor: Praní minulosti kladivem">
+                            </div>
+
+                        </a>
+
+                    </article>
 
                 </div>
-
 
             </div>
 
         </section>
-
 
         <!-- =====================================
              FOOTER
@@ -1019,9 +973,8 @@
 
     </div>
 
-
     <!-- =====================================
-         MODAL – PDF KATALOG
+         UNIVERZÁLNÍ MODAL PRO PDF
     ====================================== -->
 
     <div
@@ -1036,8 +989,11 @@
 
             <div class="modal-header">
 
-                <h2 id="pdf-modal-title" class="modal-title" style="border:0;padding:0;margin:0;text-transform:none;font-size:1rem;">
-                    Katalog grafických prací
+                <h2
+                    id="pdf-modal-title"
+                    class="modal-title"
+                    style="border:0;padding:0;margin:0;text-transform:none;font-size:1rem;">
+                    PDF dokument
                 </h2>
 
                 <div class="modal-actions">
@@ -1054,7 +1010,7 @@
                     <button
                         type="button"
                         class="modal-close"
-                        aria-label="Zavřít katalog">
+                        aria-label="Zavřít PDF">
                         &times;
                     </button>
 
@@ -1071,7 +1027,8 @@
                 <iframe
                     id="pdf-modal-frame"
                     class="modal-frame"
-                    title="Katalog grafických prací (PDF)"></iframe>
+                    title="PDF dokument">
+                </iframe>
 
             </div>
 
@@ -1079,62 +1036,80 @@
 
     </div>
 
-
     <script>
+        /* =========================================
+           AKTUÁLNÍ ROK
+        ========================================= */
+
         document.getElementById("year").textContent =
             new Date().getFullYear();
 
 
         /* =========================================
-           MODAL S PDF
+           UNIVERZÁLNÍ MODAL S PDF
         ========================================= */
 
         (function () {
 
-            /*
-             * GitHub URL typu /blob/ nejde vložit do iframe
-             * (GitHub to blokuje), proto se v iframe používá adresa
-             * přes CDN jsDelivr, která servíruje soubor přímo
-             * z repozitáře (repozitář musí být veřejný).
-             *
-             * Formát: https://cdn.jsdelivr.net/gh/UŽIVATEL/REPO@VĚTEV/SOUBOR
-             *
-             * Po nahrazení PDF v repozitáři může jsDelivr několik hodin
-             * držet starou verzi. Cache lze smazat otevřením:
-             * https://purge.jsdelivr.net/gh/turektomas474/graphic-design-catalog@main/katalog_opraveny-chyby.pdf
-             *
-             * Odkaz "Otevřít na GitHubu" používá původní /blob/ URL,
-             * takže funguje vždy.
-             */
-            const PDF_EMBED_URL =
-                "https://cdn.jsdelivr.net/gh/turektomas474/graphic-design-catalog@main/katalog_opraveny-chyby.pdf";
-
-            const PDF_GITHUB_URL =
-                "https://github.com/turektomas474/graphic-design-catalog/blob/main/katalog_opraveny-chyby.pdf";
-
-
-            const modal    = document.getElementById("pdf-modal");
-            const frame    = document.getElementById("pdf-modal-frame");
-            const status   = document.getElementById("pdf-modal-status");
+            const modal = document.getElementById("pdf-modal");
+            const frame = document.getElementById("pdf-modal-frame");
+            const status = document.getElementById("pdf-modal-status");
             const external = document.getElementById("pdf-modal-external");
+            const title = document.getElementById("pdf-modal-title");
             const closeBtn = modal.querySelector(".modal-close");
-            const triggers = document.querySelectorAll("[data-modal-target='pdf-modal']");
+
+            const triggers = document.querySelectorAll(
+                "[data-modal-target='pdf-modal']"
+            );
 
             let lastFocused = null;
 
 
-            external.href = PDF_GITHUB_URL;
-
+            /* =====================================
+               OTEVŘENÍ MODALU
+            ===================================== */
 
             function openModal(trigger) {
+
                 lastFocused = trigger;
 
-                // PDF se načte až při otevření (šetří data při načtení stránky)
+                // Získání údajů přímo z právě kliknuté karty.
+                const embedUrl = trigger.dataset.pdfEmbed;
+                const githubUrl = trigger.href;
+                const pdfTitle = trigger.dataset.pdfTitle;
+
+                // Kontrola povinných údajů.
+                if (!embedUrl || !githubUrl || !pdfTitle) {
+                    console.error(
+                        "PDF karta nemá vyplněné všechny potřebné atributy:",
+                        trigger
+                    );
+
+                    window.open(githubUrl, "_blank", "noopener");
+                    return;
+                }
+
+                // Nastavení názvu dokumentu.
+                title.textContent = pdfTitle;
+
+                // Nastavení odkazu na originální PDF na GitHubu.
+                external.href = githubUrl;
+                external.setAttribute(
+                    "aria-label",
+                    "Otevřít dokument " + pdfTitle + " na GitHubu"
+                );
+
+                // Zobrazení stavu načítání.
                 status.hidden = false;
                 status.textContent = "Načítám PDF…";
-                frame.classList.remove("is-loaded");
-                frame.src = PDF_EMBED_URL;
 
+                // Nastavení titulku vloženého dokumentu.
+                frame.title = pdfTitle + " (PDF)";
+
+                // Načtení PDF, které patří ke konkrétní kartě.
+                frame.src = embedUrl;
+
+                // Otevření modalu.
                 modal.hidden = false;
                 document.body.classList.add("modal-open");
 
@@ -1142,80 +1117,123 @@
             }
 
 
+            /* =====================================
+               ZAVŘENÍ MODALU
+            ===================================== */
+
             function closeModal() {
+
                 modal.hidden = true;
                 document.body.classList.remove("modal-open");
 
-                // vyprázdnění iframe zastaví načítání a uvolní paměť
+                // Zastavení načítání a uvolnění iframe.
                 frame.removeAttribute("src");
-                frame.classList.remove("is-loaded");
 
+                status.hidden = false;
+                status.textContent = "Načítám PDF…";
+
+                // Návrat fokusu na kartu, která modal otevřela.
                 if (lastFocused) {
                     lastFocused.focus();
                 }
             }
 
 
-            // otevření kliknutím na kartu
+            /* =====================================
+               UDÁLOSTI KARET
+            ===================================== */
+
             triggers.forEach(function (trigger) {
+
                 trigger.addEventListener("click", function (event) {
+
                     event.preventDefault();
+
                     openModal(trigger);
+
                 });
+
             });
 
 
-            // zavření tlačítkem
+            /* =====================================
+               ZAVŘENÍ TLAČÍTKEM
+            ===================================== */
+
             closeBtn.addEventListener("click", closeModal);
 
 
-            // zavření kliknutím na tmavé pozadí
+            /* =====================================
+               ZAVŘENÍ KLIKNUTÍM NA POZADÍ
+            ===================================== */
+
             modal.addEventListener("click", function (event) {
+
                 if (event.target === modal) {
                     closeModal();
                 }
+
             });
 
 
-            // PDF je načtené → zobrazit iframe
+            /* =====================================
+               DOKONČENÍ NAČÍTÁNÍ IFRAME
+            ===================================== */
+
             frame.addEventListener("load", function () {
+
                 if (!frame.getAttribute("src")) {
                     return;
                 }
 
                 status.hidden = true;
-                frame.classList.add("is-loaded");
+
             });
 
 
-            // klávesnice: Esc zavře modal, Tab zůstává uvnitř modalu
+            /* =====================================
+               KLÁVESNICE
+            ===================================== */
+
             document.addEventListener("keydown", function (event) {
 
                 if (modal.hidden) {
                     return;
                 }
 
+                // Escape zavře modal.
                 if (event.key === "Escape") {
                     closeModal();
                     return;
                 }
 
+                // Udržení fokusu uvnitř modalu.
                 if (event.key === "Tab") {
+
                     const focusable = modal.querySelectorAll(
                         "a[href], button:not([disabled]), iframe"
                     );
 
                     const first = focusable[0];
-                    const last  = focusable[focusable.length - 1];
+                    const last = focusable[focusable.length - 1];
 
-                    if (event.shiftKey && document.activeElement === first) {
+                    if (
+                        event.shiftKey &&
+                        document.activeElement === first
+                    ) {
                         event.preventDefault();
                         last.focus();
-                    } else if (!event.shiftKey && document.activeElement === last) {
+
+                    } else if (
+                        !event.shiftKey &&
+                        document.activeElement === last
+                    ) {
                         event.preventDefault();
                         first.focus();
                     }
+
                 }
+
             });
 
         })();
